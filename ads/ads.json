@@ -11,6 +11,6 @@
     { "file": "promo-8.jpeg", "fridayOnly": false, "priority": 2, "duration": 4 },
     { "file": "friday-1.jpeg", "fridayOnly": true, "priority": 11, "duration": 8 },
     { "file": "friday-2.jpeg", "fridayOnly": true, "priority": 10, "duration": 7 },
-    { "file": "wedding.jpeg", "fridayOnly": false, "priority": 1, "duration": 2 }
+    { "file": "wedding.jpeg", "fridayOnly": false, "priority": 12, "duration": 2 }
   ]
 }
