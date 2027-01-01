@@ -9,6 +9,7 @@
     { "file": "promo-6.jpeg", "fridayOnly": false },
     { "file": "promo-7.jpeg", "fridayOnly": false },
     { "file": "promo-8.jpeg", "fridayOnly": false },
+    { "file": "wedding.jpeg", "fridayOnly": false },
     { "file": "friday-1.jpeg", "fridayOnly": true },
     { "file": "friday-2.jpeg", "fridayOnly": true }
   ]
