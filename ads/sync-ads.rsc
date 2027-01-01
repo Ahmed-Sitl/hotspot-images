@@ -1,22 +1,17 @@
 # مزامنة إعلانات الهوتسبوت من GitHub إلى الميكروتيك
-# 1) ارفع مجلد ads إلى GitHub (مستودع عام)
-# 2) عدّل AdsRepoUrl أدناه
-# 3) من ترمينال الميكروتيك بعد رفع الملف:
-#    /import hotspot/ads/sync-ads.rsc
-# أو الصق الأوامر هنا بعد تعديل الرابط
+# مجلد الصفحة على الراوتر: alnooah777920256
+# المستودع: https://github.com/Ahmed-Sitl/hotspot-images
 #
-# مثال raw:
-#   https://raw.githubusercontent.com/USER/REPO/main/ads
-# مثال jsDelivr (أثبت غالبًا):
-#   https://cdn.jsdelivr.net/gh/USER/REPO@main/ads
+# بعد رفع الملف للراوتر:
+#    /import alnooah777920256/ads/sync-ads.rsc
 #
-# أنشئ المجلد مرة واحدة برفع أي ملف إلى hotspot/ads
-# غيّر USER/REPO في سطر repoUrl داخل السكربت أدناه
+# إن فشل HTTPS مع raw.githubusercontent.com جرّب:
+#   https://cdn.jsdelivr.net/gh/Ahmed-Sitl/hotspot-images@main/ads
 
 /system script remove [find name="sync-hotspot-ads"]
 /system script add name="sync-hotspot-ads" policy=read,write,policy,test source={
-  :local repoUrl "https://raw.githubusercontent.com/Ahmed-Sitl/hostpot-images/main/ads"
-  :local dst "hotspot/ads"
+  :local repoUrl "https://raw.githubusercontent.com/Ahmed-Sitl/hotspot-images/main/ads"
+  :local dst "alnooah777920256/ads"
   :local keep ",ads.json,ads-list.txt,sync-ads.rsc,"
 
   /tool fetch url=($repoUrl . "/ads.json") dst-path=($dst . "/ads.json") mode=https check-certificate=no
