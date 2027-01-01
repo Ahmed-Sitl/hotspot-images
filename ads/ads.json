@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "images": [
+    { "file": "promo-1.jpeg", "fridayOnly": false },
+    { "file": "promo-2.jpeg", "fridayOnly": false },
+    { "file": "promo-3.jpeg", "fridayOnly": false },
+    { "file": "promo-4.jpeg", "fridayOnly": false },
+    { "file": "promo-5.jpeg", "fridayOnly": false },
+    { "file": "promo-6.jpeg", "fridayOnly": false },
+    { "file": "promo-7.jpeg", "fridayOnly": false },
+    { "file": "promo-8.jpeg", "fridayOnly": false },
+    { "file": "friday-1.jpeg", "fridayOnly": true },
+    { "file": "friday-2.jpeg", "fridayOnly": true }
+  ]
+}
