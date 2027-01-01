@@ -26,7 +26,10 @@
     :local content [/file get $listId contents]
     :set keep ($keep . $content . ",")
     :foreach fname in=[:toarray $content] do={
-      :if ([:len $fname] > 0) do={
+      :while ([:len $fname] > 0 && ([:pick $fname ([:len $fname] - 1)] = "\r" || [:pick $fname ([:len $fname] - 1)] = "\n" || [:pick $fname ([:len $fname] - 1)] = " ")) do={
+        :set fname [:pick $fname 0 ([:len $fname] - 1)]
+      }
+      :if ([:len $fname] > 4 && ([:find $fname ".jpeg"] != nil || [:find $fname ".jpg"] != nil || [:find $fname ".png"] != nil || [:find $fname ".webp"] != nil)) do={
         /tool fetch url=($repoUrl . "/" . $fname) dst-path=($dst . "/" . $fname) mode=https check-certificate=no
         :delay 2s
       }
