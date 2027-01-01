@@ -1,14 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "images": [
     { "file": "promo-1.jpeg", "fridayOnly": false, "priority": 9, "duration": 6 },
     { "file": "promo-2.jpeg", "fridayOnly": false, "priority": 8, "duration": 5 },
-    { "file": "promo-3.jpeg", "fridayOnly": false, "priority": 7, "duration": 5 },
-    { "file": "promo-4.jpeg", "fridayOnly": false, "priority": 6, "duration": 4 },
-    { "file": "promo-5.jpeg", "fridayOnly": false, "priority": 5, "duration": 4 },
-    { "file": "promo-6.jpeg", "fridayOnly": false, "priority": 4, "duration": 4 },
-    { "file": "promo-7.jpeg", "fridayOnly": false, "priority": 3, "duration": 4 },
-    { "file": "promo-8.jpeg", "fridayOnly": false, "priority": 2, "duration": 4 },
     { "file": "friday-1.jpeg", "fridayOnly": true, "priority": 11, "duration": 8 },
     { "file": "friday-2.jpeg", "fridayOnly": true, "priority": 10, "duration": 7 },
     { "file": "wedding.jpeg", "fridayOnly": false, "priority": 12, "duration": 2 },
